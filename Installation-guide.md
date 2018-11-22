@@ -58,6 +58,8 @@ DB_HOST=localhost
 ### Step 4: Start a docker container
 `sudo docker run -d -p 80:80 --restart=unless-stopped --env-file ./10books_config.list 10clouds/10books`
 
+It should take about 30 seconds to start the app. 
+  
 ### Step 5: Set an admin user
 Each time new user logs in with google, record in `users` table will be created.
 
