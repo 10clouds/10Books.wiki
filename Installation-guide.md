@@ -55,7 +55,7 @@ DB_NAME=10books
 DB_HOST=localhost
 ```
 
-### Step 4: Start docker container
+### Step 4: Start a docker container
 `sudo docker run -d -p 80:80 --restart=unless-stopped --env-file ./10books_config.list 10clouds/10books`
 
 ### Step 5: Set an admin user
