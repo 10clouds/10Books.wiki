@@ -1,0 +1,1 @@
+This repo includes `docker-compose.yml` file with predefined config that will allow you to launch the app on `localhost:4000`. Just run `docker-compose up` and you're done.
