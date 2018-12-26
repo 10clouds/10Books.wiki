@@ -1,10 +1,11 @@
 10Books is built on top of [Phoenix](https://phoenixframework.org/), some parts of the app are using [react](https://reactjs.org/) and [redux](https://redux.js.org/). 
 
-In order to launch development version, you need Elixir, Node.js and PostgresSQL installed on your OS. Then run following:
+In order to launch development version, you need Elixir, Node.js and PostgresSQL installed on your OS. Then, run following:
 1. `mix deps.get` to install Elixir dependencies
 2. `cd assets && yarn && cd ..` to install JavaScript dependencies
 3. `mix do ecto.create, ecto.migrate` to setup database
 4. `mix phx.server` to start local server
+5. `psql -U postgres -d lib_ten_dev < priv/repo/postgres_dump.sql` to load seed data
 
 ## High level arhitecture overview
 #### Routing and layout
