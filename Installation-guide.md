@@ -1,21 +1,21 @@
 ### Requirements
-* Google OAuth credentials (PRs for other auth methods are welcome)
-* SMTP server
-* PostgreSQL database
-* Docker
+- Google OAuth credentials (PRs for other auth methods are welcome)
+- SMTP server
+- PostgreSQL database
+- Docker
 
-### Step 1: Setup Google OAuth credentials
-Go to https://console.cloud.google.com/apis/credentials and add new OAuth client ID with following info
+## Step 1: Setup Google OAuth credentials
+Go to https://console.cloud.google.com/apis/credentials and add new OAuth client ID with the following info:
 
 **Application type:** `Web application`   
 **Authorized JavaScript origins:** `YOUR_HOSTNAME`   
 **Authorized redirect URIs:** `YOUR_HOSTNAME/auth/google/callback`   
 
-### Step 2: Prepare SMTP credentials
-Make sure that your SMTP is working correctly and you can send emails from custom address that u'll later add as `SMTP_FROM_EMAIL` config option. Read this [blog post](http://commandlinemac.blogspot.com/2008/12/smtp-testing-from-command-line.html) for additional info.
+## Step 2: Prepare SMTP credentials
+Make sure that your SMTP is working correctly and you can send emails from a custom address that you’ll later add as `SMTP_FROM_EMAIL` config option. Read this [blog post](http://commandlinemac.blogspot.com/2008/12/smtp-testing-from-command-line.html) for additional info.
 
-### Step 3: Prepare config file
-Create a `10books_config.list` file with following options:
+## Step 3: Prepare config file
+Create a file `10books_config.list` with following options:
 
 |Key|Description|
 |-|-|
@@ -55,14 +55,14 @@ DB_NAME=10books
 DB_HOST=localhost
 ```
 
-### Step 4: Start a docker container
+## Step 4: Start a docker container
 `sudo docker run -d -p 80:80 --restart=unless-stopped --env-file ./10books_config.list 10clouds/10books`
 
 It should take about 30 seconds to start the app. 
   
-### Step 5: Set an admin user
-Each time new user logs in with google, record in `users` table will be created.
+## Step 5: Set an admin user
+Each time a new user logs in with Google, a record in `users` table will be created.
 
-To set up first admin user you'll need to manually set `is_admin` to `true` for that user e.g. `UPDATE users SET is_admin = true WHERE email = 'ruslan.savenok@10clouds.com';`
+To set up the first admin user you'll need to manually set `is_admin` to `true` for that user in PostgreSQL, for example, using SQL query `UPDATE users SET is_admin = true WHERE email = 'ruslan.savenok@10clouds.com';`
 
-Once first admin is assigned, he'll be able to add next admins from a web UI `/admin/users`
+Once the first admin is assigned, they'll be able to add additional admins from a web UI `/admin/users`
