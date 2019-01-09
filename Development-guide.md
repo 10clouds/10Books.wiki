@@ -29,6 +29,6 @@ Eacth time there's `INSERT`, `UPDATE` or `DELETE` on related tables, PostgreSQL 
 #### Admin
 Only user with `is_admin: true` flag can access. Fully done with phoenix controllers and views, without single line of javascript.
 
-## Local demo with `docker-compose.yml`
+## Local demo with docker
 1. Run `docker-compose up` to boot the app. It will spawn on http://localhost:4000
 2. Run `cat priv/repo/postgres_dump.sql | docker exec -i YOUR_CONTAINER_ID psql -U postgres` to upload seed data. Where `YOUR_CONTAINER_ID` is a container id from `docker ps`
