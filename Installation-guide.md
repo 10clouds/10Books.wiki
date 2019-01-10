@@ -51,7 +51,7 @@ SMTP_PASSWORD=test
 
 DB_USERNAME=postgres
 DB_PASSWORD=postgres
-DB_NAME=10books
+DB_NAME=prod_10books
 DB_HOST=localhost
 ```
 
