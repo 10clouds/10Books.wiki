@@ -34,7 +34,9 @@ Create a file `10books_config.list` with following options:
 |DB_NAME|PostgreSQL database name|
 |DB_HOST|PostgreSQL host|
 
-Example file. Values **MUST NOT** have quotes.
+Example file:
+* Values **MUST NOT** have quotes.
+* Make sure that you have crated database for `DB_NAME`
 ```
 GOOGLE_OAUTH_ALLOWED_DOMAINS=gmail.com
 GOOGLE_OAUTH_CLIENT_ID=1042788706751-9blqj83j8r127qc0hlecf23is1erkhpc.apps.googleusercontent.com
