@@ -52,7 +52,7 @@ SMTP_PASSWORD=test
 DB_USERNAME=postgres
 DB_PASSWORD=postgres
 DB_NAME=prod_10books
-DB_HOST=localhost
+DB_HOST=host.docker.internal
 ```
 
 ## Step 4: Start a docker container
