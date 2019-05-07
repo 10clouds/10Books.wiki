@@ -12,7 +12,7 @@ In order to launch the dev version, you need to have Elixir, Node.js and Postgre
 Done with phoenix router. Because of this, we have a mix of back-end and react rendered html. Therefore, CSS is written using SCSS and BEM naming convention (instead of CSS-in-JS commonly used with React apps).
 
 #### Authentication
-We use `ueberauth` package with phoenix html views. User log in only with valid google account (domain must match one of `allowed_google_auth_domains`)
+We use `ueberauth` package with phoenix html views. User can sign in only with a valid google account (domain must match one of `allowed_google_auth_domains`)
 
 There are 2 types of users:
 * `default` - can do everything in "Library" section and suggest/vote for books in "Orders" section.
