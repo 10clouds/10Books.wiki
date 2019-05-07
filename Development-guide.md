@@ -24,7 +24,7 @@ React components rendered inside phoenix layout. When component is initialised, 
 Each time there's `INSERT`, `UPDATE` or `DELETE` on related tables, PostgreSQL will trigger `NOTIFY`command with `category_updated, category_id` or `product_updated, product_id`. `postgres_listener.ex` is listening for those events and forwards information to related channels. Channel then will fetch required data and push new message to the client.
 
 #### Admin Pages (/admin)
-Only user with `is_admin: true` flag can access. Fully done with phoenix controllers and views, without a single line of javascript.
+Only user with `is_admin: true` flag can access. Fully done with phoenix controllers and views.
 
 ## Local demo with docker
 1. Run `docker-compose up` to boot the app. It will spawn on http://localhost:4000
