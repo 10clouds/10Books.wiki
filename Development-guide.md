@@ -9,7 +9,7 @@ In order to launch the dev version, you need to have Elixir, Node.js and Postgre
 
 ## High level architecture overview
 #### Routing and layout
-Done with phoenix router. Because of this, we have a mix of back-end rendered and react html. Therefore, CSS is written using SCSS and BEM naming convention instead of CSS-in-JS commonly used with React apps.
+Done with phoenix router. Because of this, we have a mix of back-end and react rendered html. Therefore, CSS is written using SCSS and BEM naming convention (instead of CSS-in-JS commonly used with React apps).
 
 #### Authentication
 We use ueberauth package and phoenix html views. User must be logged in with google account and domain matching allowed_google_auth_domains.
