@@ -3,9 +3,10 @@
 In order to launch the dev version, you need to have Elixir, Node.js and PostgresSQL installed on your OS. Then, run following:
 1. `mix deps.get` to install Elixir dependencies
 2. `cd assets && yarn && cd ..` to install JavaScript dependencies
-3. `mix do ecto.create, ecto.migrate` to setup database
+3. `mix ecto.create` to create database  
+4. `psql -U postgres -d lib_ten_dev < priv/repo/postgres_dump.sql` to load seed data
+3. `mix ecto.migrate` to apply latest db migrations
 4. `mix phx.server` to start local server
-5. `psql -U postgres -d lib_ten_dev < priv/repo/postgres_dump.sql` to load seed data
 
 ## High level architecture overview
 #### Routing and layout
