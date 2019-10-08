@@ -22,7 +22,7 @@ Create a file `10books_config.list` with following options:
 |GOOGLE_OAUTH_ALLOWED_DOMAINS|Whitelist of allowed domains for google OAuth e.g. `gmail.com` or `gmail.com,10clouds.com`|
 |GOOGLE_OAUTH_CLIENT_ID|Google OAuth client id|
 |GOOGLE_OAUTH_CLIENT_SECRET|Google OAuth client secret|
-|SECRET_KEY|Secret string of minimum 64 characters used to encrypt session cookies. You can generate one [here](https://onlinerandomtools.com/generate-random-string )|
+|SECRET_KEY|Secret string of minimum 64 characters used to encrypt session cookies. You can generate one using `docker run 10clouds/10books gen_session_key`|
 |HOSTNAME|Hostname that is used to build links e.g. `books.yourcompany.com`|
 |SMTP_FROM_EMAIL|Notifications will be sent from this email|
 |SMTP_SERVER|-|
