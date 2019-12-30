@@ -12,7 +12,7 @@ Go to https://console.cloud.google.com/apis/credentials and add new OAuth client
 **Authorized redirect URIs:** `YOUR_HOSTNAME/auth/google/callback`   
 
 ## Step 2: Prepare SMTP credentials
-Make sure that your SMTP is working correctly and you can send emails from a custom address that you’ll later add as `SMTP_FROM_EMAIL` config option. Read this [blog post](http://commandlinemac.blogspot.com/2008/12/smtp-testing-from-command-line.html) for additional info.
+Make sure that your SMTP is working correctly and you can send emails from a custom address that you’ll later add as `SMTP_FROM_EMAIL` config option.
 
 ## Step 3: Prepare config file
 Create a file `10books_config.list` with following options:
